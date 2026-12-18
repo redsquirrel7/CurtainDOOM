@@ -1,0 +1,24 @@
+# Local configs, credentials, virtual environments and generated data
+/config.toml
+.env
+.env.*
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+/build/
+/dist/
+/reference/
+/chocolate-doom-curtain*/
+*.wad
+*.WAD
+*.lmp
+*.dsg
+*.btsnoop
+*.pcap
+*.pcapng
+*.log
+*.zip
+*.rgb

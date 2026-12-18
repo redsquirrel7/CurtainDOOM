@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "curtain-cli"
+dynamic = ["version"]
+description = "Local CLI for supported Surplife C2 LED curtains"
+requires-python = ">=3.11"
+dependencies = ["bleak>=3,<4", "Pillow>=10", "surplife-ble==0.2.0"]
+
+[project.scripts]
+curtain = "curtain_cli.main:main"
+
+[tool.setuptools.packages.find]
+include = ["curtain_cli*"]
+
+[tool.setuptools.dynamic]
+version = {attr = "curtain_cli.__version__"}

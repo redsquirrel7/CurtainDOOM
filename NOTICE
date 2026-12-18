@@ -1,0 +1,16 @@
+CurtainDOOM
+Copyright (C) 2026 Squ1rr3l
+
+CurtainDOOM's own code (the Python CLI, the C curtain renderer and the build
+and patch scripts) is licensed under the GNU General Public License, version 2
+or (at your option) any later version. The full GPL v2 text is in LICENSE.
+
+Chocolate Doom is GPL-licensed; its files keep their own copyright notices and
+license terms. The build script downloads it; no Chocolate Doom source,
+compiled engine, WAD, app binary or capture log is included in this repository.
+
+The CLI depends on ha-surplife-ble by Nathan Bland (MIT License,
+https://github.com/NathanBland/ha-surplife-ble), installed separately and not
+bundled here. See README.md for full credits and protocol sources.
+
+No claim of endorsement or ownership of the DOOM or Surplife names is made.

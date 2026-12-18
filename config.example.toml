@@ -1,0 +1,12 @@
+[device]
+# Uncomment and replace with your own device address from `curtain scan`.
+# address = "02:00:00:00:00:01"
+owned = []
+# adapter = "hci0"
+grid = 16
+scan_timeout = 5.0
+
+[display]
+brightness = 30
+speed = 75
+controller_side = "left"

@@ -1,0 +1,3 @@
+#define ML_SECRET 32
+#define ML_DONTDRAW 128
+#define ML_MAPPED 256
