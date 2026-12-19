@@ -97,6 +97,21 @@ cc -std=c99 -Wall -Wextra -Werror -Iengine/tests engine/tests/test_render.c -lm 
 
 Python tests use mocked sessions; C tests use stand-in engine structs. They do not replace a real engine build and visual testing. The CI runs these tests without hardware or WAD files.
 
+## Research & Technical Whitepaper
+
+CurtainDOOM started as an investigation into the Bluetooth
+protocol used by a Christmas LED curtain and evolved into
+a custom 256-pixel renderer for DOOM.
+
+The whitepaper documents the reverse engineering process,
+protocol discoveries, performance benchmarks, failed
+experiments, and final implementation.
+
+**Author:** Squ1rr3l
+
+- [Read the whitepaper](docs/CurtainDOOM_Whitepaper.md)
+- [Download the PDF](docs/CurtainDOOM_Whitepaper.pdf)
+
 ## Credits and licensing
 
 CurtainDOOM is built on other people's work:
